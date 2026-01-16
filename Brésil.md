@@ -1,7 +1,7 @@
 # La recherche
 Pour le Brésil, avec seulement 2 ou 3 créneaux de recherche au départ, chaque jour compte. Ta priorité absolue est de booster ta vitesse de recherche et ta capacité industrielle avant que la tension mondiale ne monte.
 
-Voici l'ordre exact que je te conseille de suivre pour optimiser ton départ :
+## Ordre à suivre pour optimiser son départ :
 
 ### 1. Le "Big Three" de Janvier 1936
 
@@ -51,7 +51,52 @@ N'oublie pas que tes **Focus Nationaux** peuvent te donner des "Recherches accé
 
 * **Conseil :** Ne recherche pas les chars légers de 1941 à l'aveugle. Attends d'avoir activé le focus qui te donne le bonus pour gagner 150 jours de recherche.
 
-**Est-ce que tu veux que je te dise quels focus nationaux du Brésil donnent précisément ces bonus de recherche pour les chars ou l'industrie ?**
+## Focus nationaux du Brésil qui donnent des bonus de recherche pour les chars ou l'industrie 
+
+Pour maximiser ta vitesse de recherche avec le Brésil (via le DLC *Trial of Allegiance*), voici les focus spécifiques que tu dois viser. Ils te permettent de "sauter" des années de recherche et d'obtenir tes **Jaguars** bien avant tes voisins.
+
+### 1. La Branche Industrielle (Le moteur de la recherche)
+
+Cherche d'abord à débloquer ton **4ème créneau de recherche** (Research Slot).
+
+* **Focus : "Plan quinquennal" (Five Year Plan) :** C’est le point d'entrée pour booster ton industrie.
+* **Focus : "Institut Technologique de l'Aéronautique" :** Ce focus est excellent car il donne un bonus de recherche permanent et aide à débloquer les créneaux supplémentaires.
+* **Focus : "Créer l'industrie sidérurgique nationale" :** En plus de l'acier, il débloque souvent des bonus pour l'industrie lourde.
+
+### 2. La Branche Militaire (Spécial Jaguar)
+
+C'est ici que tu gagnes les bonus de 100% pour tes chars :
+
+* **Focus : "Modernisation de l'Armée" :** Donne l'XP d'armée nécessaire pour le designer.
+* **Focus : "Achat de matériel étranger" :** Très puissant. Il te permet souvent de choisir entre un bonus pour les chars ou pour l'artillerie. Choisis les **chars**.
+* **Focus : "Développement de blindés nationaux" :** Ce focus te donne **2 bonus de recherche de 100%** pour les châssis de chars légers. C'est grâce à lui que tu peux rechercher le châssis de 1940 dès la fin 1938 !
+
+### 3. La Branche de l'Armée de l'Air (Logistique)
+
+* **Focus : "Force Aérienne Brésilienne" :** Donne des bonus pour les chasseurs.
+* **Focus : "Transporteurs pour l'Amazonie" :** Ce focus est spécifique au Brésil. Il te donne un bonus de recherche énorme pour les **Avions de Transport**. Ne le manque pas, c'est la clé de ta logistique en jungle.
+
+---
+
+### 💡 Stratégie de cumul (Le "Boost")
+
+La règle d'or dans HOI4 est de ne pas utiliser tes bonus de 100% sur des technologies de 1936 qui ne prennent que 50 jours.
+
+1. Recherche le châssis de **1936** normalement (ou avec le premier petit bonus).
+2. Garde ton bonus de focus de 100% pour le châssis de **1940**.
+3. Lance la recherche de 1940 par anticipation (même avec un petit malus de temps) : le bonus de 100% annulera le malus et te donnera le char de 1940 en 1938.
+
+### Résumé de ton "Plan de Focus" Recherche :
+
+1. **Politique/Industrie** jusqu'au 4ème slot.
+2. **Modernisation de l'Armée** pour l'XP.
+3. **Développement de blindés** pour le boost du Jaguar 1940.
+4. **Transporteurs pour l'Amazonie** juste avant d'attaquer le Venezuela.
+
+
+
+
+
 -----------------------
 # Armée de terre
 Pour le Brésil, la composition de vos divisions doit impérativement s'adapter à deux facteurs : la **faiblesse de votre industrie** au départ et le **terrain atroce** (jungle et montagnes) d'Amérique du Sud.
