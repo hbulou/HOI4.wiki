@@ -1,3 +1,58 @@
+# La recherche
+Pour le Brésil, avec seulement 2 ou 3 créneaux de recherche au départ, chaque jour compte. Ta priorité absolue est de booster ta vitesse de recherche et ta capacité industrielle avant que la tension mondiale ne monte.
+
+Voici l'ordre exact que je te conseille de suivre pour optimiser ton départ :
+
+### 1. Le "Big Three" de Janvier 1936
+
+Dès le premier jour, lance ces trois recherches (si tu as les créneaux) :
+
+1. **Construction I :** Indispensable pour construire tes usines civiles plus vite.
+2. **Outils de base (Basic Machine Tools) :** Pour augmenter le plafond d'efficacité de tes usines de fusils.
+3. **Traitement électronique (Electronic Mechanical Engineering) :** C'est le plus important. Il donne un bonus de **+3% ou +4% de vitesse de recherche** pour tout le reste de la partie.
+
+---
+
+### 2. La Phase Industrielle (Mi-1936 à 1937)
+
+Une fois les premières recherches finies, enchaîne sur :
+
+* **Construction II :** Ne t'arrête jamais de chercher les technologies de construction.
+* **Machines-outils concentrées (Dispersed Industry) :** * *Pourquoi concentrée ?* Pour le Brésil, l'industrie **Dispersée** est souvent meilleure car elle protège tes usines contre les bombardements américains potentiels et permet de changer de modèle de char plus vite sans perdre toute ton efficacité.
+* **Radio :** Crucial pour la défense et pour que tes unités de chars Jaguar communiquent mieux (bonus de "Reinforce Rate").
+
+---
+
+### 3. La Course au "Jaguar" (Fin 1937 - 1938)
+
+C'est ici que tu prépares ton arme secrète :
+
+1. **Châssis de char léger 1936 :** À lancer dès que possible.
+2. **Artillerie de soutien (Support Artillery) :** Indispensable pour le module de tes chars.
+3. **Canon de soutien rapproché (Close Support Gun) :** Il se trouve dans l'arbre de l'artillerie (c'est le deuxième canon). C'est le module que tu mettras sur ton Jaguar pour massacrer l'infanterie.
+4. **Compagnie de Logistique I :** Ne lance aucune invasion avant d'avoir fini cette recherche.
+
+---
+
+### 4. Le Tableau des Priorités de Recherche
+
+| Priorité | Technologie | Timing Idéal |
+| --- | --- | --- |
+| **Vitale** | Électronique & Construction | Permanent |
+| **Militaire** | Châssis Léger + Canon CSG | Fin 1937 |
+| **Navale** | Sous-marins 1940 | 1939 (via vol de plans) |
+| **Aérienne** | Avion de Transport | 1938/1939 |
+
+---
+
+### 💡 L'astuce pour gagner du temps
+
+N'oublie pas que tes **Focus Nationaux** peuvent te donner des "Recherches accélérées" (bonus de 100%).
+
+* **Conseil :** Ne recherche pas les chars légers de 1941 à l'aveugle. Attends d'avoir activé le focus qui te donne le bonus pour gagner 150 jours de recherche.
+
+**Est-ce que tu veux que je te dise quels focus nationaux du Brésil donnent précisément ces bonus de recherche pour les chars ou l'industrie ?**
+-----------------------
 # Armée de terre
 Pour le Brésil, la composition de vos divisions doit impérativement s'adapter à deux facteurs : la **faiblesse de votre industrie** au départ et le **terrain atroce** (jungle et montagnes) d'Amérique du Sud.
 
