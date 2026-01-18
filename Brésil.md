@@ -4,6 +4,8 @@
 
 [La marine](https://github.com/hbulou/HOI4/wiki/La-marine)
 
+[L'aviation](https://github.com/hbulou/HOI4/wiki/L'aviation)
+
 [La construction](https://github.com/hbulou/HOI4/wiki/La-construction)
 
 ------------------------------------------------------------
