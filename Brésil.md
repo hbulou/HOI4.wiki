@@ -1,5 +1,6 @@
 [La recherche](https://github.com/hbulou/HOI4/wiki/La-recherche)
-{L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
+
+[L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
 
 ------------------------------------------------------------
 
