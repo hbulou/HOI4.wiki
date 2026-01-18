@@ -55,7 +55,7 @@ Indispensable si tu importes de l'acier ou du pétrole par mer.
 > [!IMPORTANT]
 > **Le conseil d'expert :** En tant que Brésil, n'investis pas dans les gros navires de ligne (Cuirassés). Ils prennent trop de temps à construire. Un **Bombardier Naval** au départ de Rio fait le même travail pour 1/100ème du prix.
 
-**Est-ce que tu veux que je te montre comment configurer tes priorités de construction navale pour ne pas bloquer tes usines civiles avec trop d'importations d'acier ?**
+# Configurer les priorités de construction navale pour ne pas bloquer tes usines civiles avec trop d'importations d'acier 
 
 Pour optimiser ta construction navale sans ruiner ton économie civile, tu dois apprendre à jongler avec la règle des **8 chantiers navals**. Au Brésil, chaque usine civile utilisée pour importer de l'acier est une usine qui ne construit pas d'infrastructure en Amazonie.
 
