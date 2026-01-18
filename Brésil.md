@@ -2,6 +2,8 @@
 
 [L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
 
+[La marine](https://github.com/hbulou/HOI4/wiki/La-marine)
+
 ------------------------------------------------------------
 
 -----------------------
