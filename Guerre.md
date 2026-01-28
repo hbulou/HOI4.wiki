@@ -21,6 +21,9 @@ Voici une synthèse structurée des conseils et stratégies présentés :
  > - Le Bonus de planification (barre bleue) s'accumule lorsque vos troupes attendent avant une offensive, offrant des bonus de stats significatifs [[34:09](http://www.youtube.com/watch?v=c26yWAfVIEo&t=2049)].
 
 ## 3. La Micro-gestion au combat
+
+[Autre ressource](https://github.com/hbulou/HOI4/wiki/Microgestion)
+
 - Encerclements (Poches) : C'est la manœuvre la plus puissante. En entourant une unité ennemie et en la privant de retraite, vous la détruisez totalement au lieu de simplement la repousser. Cela cause des pertes massives de matériel et d'hommes à l'adversaire [[03:46](http://www.youtube.com/watch?v=c26yWAfVIEo&t=226)], [[31:46](http://www.youtube.com/watch?v=c26yWAfVIEo&t=1906)].
 
 - Attaques multi-flancs : Attaquer une case depuis plusieurs directions (plusieurs de vos cases vers une seule case ennemie) élargit l'aire de combat et permet d'engager plus de divisions simultanément [[21:02](http://www.youtube.com/watch?v=c26yWAfVIEo&t=1262)].
