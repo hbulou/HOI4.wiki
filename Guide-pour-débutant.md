@@ -51,4 +51,5 @@ Voici une synthèse structurée des conseils et mécaniques clés :
 
 - Organisez vos armées et affectez des généraux [[57:28](http://www.youtube.com/watch?v=WCqXIRRVZIY&t=3448)].
 
-Vous pouvez retrouver le guide complet ici : [https://www.youtube.com/watch?v=WCqXIRRVZIY](http://www.youtube.com/watch?v=WCqXIRRVZIY)
+Vous pouvez retrouver le guide complet ici : ["Hearts of Iron IV: Complete Beginners Guide 2025" from @HeartsOfIronOfficial
+](http://www.youtube.com/watch?v=WCqXIRRVZIY)
