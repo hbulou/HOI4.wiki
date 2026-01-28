@@ -31,4 +31,4 @@ Voici une synthèse structurée des points clés abordés :
 * **Chasse aux convois (Convoy Raiding) :** Très utile pour réduire la dominance ennemie, particulièrement efficace avec des sous-marins [[[04:47](http://www.youtube.com/watch?v=KlTLRKRukeU&t=287)](http://www.youtube.com/watch?v=KlTLRKRukeU&t=287)].
 * **Escorte de convois & Soutien d'invasion :** Ne génèrent pas de dominance, mais sont essentiels pour protéger vos troupes durant le trajet et fournir un bonus de bombardement côtier [[[05:11](http://www.youtube.com/watch?v=KlTLRKRukeU&t=311)](http://www.youtube.com/watch?v=KlTLRKRukeU&t=311)].
 
-Pour plus de détails sur les modèles de divisions ou les builds spécifiques, vous pouvez consulter la vidéo ici : [[https://www.youtube.com/watch?v=KlTLRKRukeU](http://www.youtube.com/watch?v=KlTLRKRukeU)](http://www.youtube.com/watch?v=KlTLRKRukeU)
+Pour plus de détails sur les modèles de divisions ou les builds spécifiques, vous pouvez consulter la vidéo ici : [https://www.youtube.com/watch?v=KlTLRKRukeU](http://www.youtube.com/watch?v=KlTLRKRukeU)
