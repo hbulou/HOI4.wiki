@@ -21,7 +21,7 @@ Voici une synthèse des points clés pour optimiser votre début de partie :
 
  - Technologie : Chaque technologie d'industrie débloque des emplacements. Pour une province à 5 slots, vous ne gagnez qu'un slot par recherche, contre deux pour une province à 10 slots. Cela limite drastiquement le gain à long terme de l'infrastructure pour un mineur [[13:06](http://www.youtube.com/watch?v=IlX21oyFh-w&t=786)].
 
-4.** Conclusions pour votre partie**
+4. ** Conclusions pour votre partie**
  - Priorité 1-6 usines : Construisez l'infrastructure dans vos meilleures provinces pour accélérer vos futures usines [[16:36](http://www.youtube.com/watch?v=IlX21oyFh-w&t=996)].
 
  - Plus de 8 usines : Oubliez l'infrastructure pour l'économie pure ; passez directement aux usines civiles ou militaires [[15:10](http://www.youtube.com/watch?v=IlX21oyFh-w&t=910)].
