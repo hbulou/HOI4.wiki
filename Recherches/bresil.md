@@ -1,5 +1,5 @@
  ## Priorités de recherche technologique pour le Brésil afin de débloquer ces modules rapidement 
-
+essai
 Pour transformer le Brésil en une puissance régionale capable de produire ces chars "Jaguar", votre ordre de recherche doit être très strict car vous commencez avec peu de créneaux de recherche.
 
 Voici la stratégie prioritaire pour optimiser votre technologie :
