@@ -8,7 +8,7 @@
 
 [La construction](https://github.com/hbulou/HOI4/wiki/La-construction)
 
-[Priorités de recherche](https://github.com/hbulou/HOI4/wiki/recherches-breil)
+[Priorités de recherche](https://github.com/hbulou/HOI4/wiki/recherches-bresil)
 
 
 ------------------------------------------------------------
