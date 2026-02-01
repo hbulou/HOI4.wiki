@@ -12,6 +12,8 @@
 
 [Priorités de recherche](https://github.com/hbulou/HOI4/wiki/recherches-bresil)
 
+# Le rensiegnement
+
 [Renseignement](https://github.com/hbulou/HOI4/wiki/renseignement-bresil)
 
 [Rensignement pour le Brésil](https://github.com/hbulou/HOI4/wiki/Rensignement-%E2%80%90-Br%C3%A9sil)
