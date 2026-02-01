@@ -6,6 +6,8 @@
 
 [L'aviation](https://github.com/hbulou/HOI4/wiki/L'aviation)
 
+[Doctrinnes aériennes](https://github.com/hbulou/HOI4/wiki/Doctrines-a%C3%A9riennes-%E2%80%90-Le-Br%C3%A9sil)
+
 [La construction](https://github.com/hbulou/HOI4/wiki/La-construction)
 
 [Priorités de recherche](https://github.com/hbulou/HOI4/wiki/recherches-bresil)
