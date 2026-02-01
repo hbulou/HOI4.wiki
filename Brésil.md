@@ -56,13 +56,7 @@ Si vous n'avez pas encore les moyens de produire des chars, utilisez une infante
 * **Composition :** 9 bataillons d'Infanterie + 2 bataillons d'Artillerie (Largeur : **24**).
 * **Soutien :** Génie, Artillerie, et **Anti-Air de soutien** (pour contrer la supériorité aérienne ennemie et percer les blindés légers).
 
-### 3. La "Force de Jungle" (Spécificité Sud-Américaine)
 
-Le Brésil possède des bonus pour la jungle. Les divisions lourdes y meurent de faim (attrition).
-
-* **Composition :** 6 bataillons de **Chasseurs de Jungle** (ou infanterie légère).
-* **Soutien :** Compagnies de logistique (Crucial pour réduire la consommation de ravitaillement dans l'Amazonie).
-* **Note :** Gardez ces divisions petites (largeur 12 ou 15) pour qu'elles ne saturent pas le ravitaillement local.
 
 ### 4. La Division de Percée (Blindés légers)
 
