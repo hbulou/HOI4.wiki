@@ -15,9 +15,9 @@ Ne lance pas l'agence trop tôt (1936) car tu as besoin de tes usines civiles po
 
 
 
-### 2. Le recrutement : "Le Gentleman Insaisissable"
+### 2. Le recrutement : "Chef de la police politique"
 
-Dès que tu as assez de poids politique (PP), recrute le conseiller **Illusive Gentleman**.
+Dès que tu as assez de poids politique (PP), recrute le conseiller **Chef de la police politique**.
 
 * **Pourquoi ?** Il te donne un **deuxième espion**. Sans lui, tu es limité à un seul agent, ce qui rend les opérations complexes (comme le vol de plans) impossibles à réaliser rapidement.
 
