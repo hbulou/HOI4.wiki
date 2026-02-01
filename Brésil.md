@@ -1,18 +1,28 @@
-[La recherche](https://github.com/hbulou/HOI4/wiki/La-recherche)
+# L'armée
 
 [L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
 
+## La marine
+
 [La marine](https://github.com/hbulou/HOI4/wiki/La-marine)
+
+## L'aviation
 
 [L'aviation](https://github.com/hbulou/HOI4/wiki/L'aviation)
 
 [Doctrinnes aériennes](https://github.com/hbulou/HOI4/wiki/Doctrines-a%C3%A9riennes-%E2%80%90-Le-Br%C3%A9sil)
 
+# La construction
+
 [La construction](https://github.com/hbulou/HOI4/wiki/La-construction)
+
+# La recherche
+
+[La recherche](https://github.com/hbulou/HOI4/wiki/La-recherche)
 
 [Priorités de recherche](https://github.com/hbulou/HOI4/wiki/recherches-bresil)
 
-# Le rensiegnement
+# Le renseignement
 
 [Renseignement](https://github.com/hbulou/HOI4/wiki/renseignement-bresil)
 
