@@ -20,12 +20,13 @@ Comme tu n'auras pas assez de chars au début pour équiper une division entièr
 * **La conversion :** Une fois que tu as stocké environ **100 à 200 chars Jaguar** dans tes réserves, change le modèle de cette division entraînée en "Division Jaguar".
 * **Avantage :** Cela évite que tes chars ne soient gaspillés dans des exercices d'entraînement où ils perdent de la fiabilité et consomment du carburant pour rien.
 
-## 3. La gestion du Manpower (Main-d'œuvre)
+## 3. La "Force de Jungle" (Spécificité Sud-Américaine)
 
-Le Brésil commence avec une population correcte, mais ses lois de conscription sont faibles.
+Le Brésil possède des bonus pour la jungle. Les divisions lourdes y meurent de faim (attrition).
 
-* **Ne recrute pas trop vite :** Si tu lances 20 divisions d'un coup, ton stock de "Manpower" tombera à zéro. Garde toujours un pool de **50k à 100k hommes libres** pour renforcer tes unités qui subissent des pertes au combat.
-* **Hôpitaux de campagne :** Si tu vois que tes réserves d'hommes fondent, ajoute des compagnies d'Hôpitaux de campagne à tes divisions Jaguar. C'est vital pour le Brésil.
+* **Composition :** 6 bataillons de **Chasseurs de Jungle** (ou infanterie légère).
+* **Soutien :** Compagnies de logistique (Crucial pour réduire la consommation de ravitaillement dans l'Amazonie).
+* **Note :** Gardez ces divisions petites (largeur 12 ou 15) pour qu'elles ne saturent pas le ravitaillement local.
 
 ## 4. L'entraînement des unités d'élite (Spéciales)
 
@@ -34,7 +35,17 @@ L'Amérique du Sud, c'est de la montagne et de la jungle.
 * **Alpinistes (Mountaineers) :** Entraîne **4 divisions** d'alpinistes dès 1937. Elles seront indispensables pour passer les Andes contre le Chili ou la Bolivie.
 * **Parachutistes (Optionnel) :** Si tu as des avions de transport, entraîner 2 petites divisions de parachutistes pour capturer un port ou un hub de ravitaillement derrière les lignes ennemies est un "game changer".
 
-## 5. Le char amphibie
+
+
+## 5. La gestion du Manpower (Main-d'œuvre)
+
+Le Brésil commence avec une population correcte, mais ses lois de conscription sont faibles.
+
+* **Ne recrute pas trop vite :** Si tu lances 20 divisions d'un coup, ton stock de "Manpower" tombera à zéro. Garde toujours un pool de **50k à 100k hommes libres** pour renforcer tes unités qui subissent des pertes au combat.
+* **Hôpitaux de campagne :** Si tu vois que tes réserves d'hommes fondent, ajoute des compagnies d'Hôpitaux de campagne à tes divisions Jaguar. C'est vital pour le Brésil.
+
+
+## 6. Le char amphibie
 
 Le char amphibie est un outil **extrêmement situationnel** pour le Brésil. Dans la majorité des cas, il sera un luxe coûteux, mais dans un scénario précis, il peut devenir ton meilleur atout.
 
