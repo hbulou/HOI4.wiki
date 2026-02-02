@@ -30,16 +30,16 @@ Le Brésil possède des bonus pour la jungle. Les divisions lourdes y meurent de
 
 
 
-----
-Pour le Brésil, les **Alpinistes** sont tes unités d'élite pour sécuriser les frontières avec le **Chili**, la **Bolivie** et le **Pérou**. Sans eux, tes Jaguars s'écraseront contre les Andes sans pouvoir avancer.
-
-En 2026, avec les nouvelles doctrines de Forces Spéciales, voici les deux compositions que je te recommande :
-
----
+-------
 
 ## 4. L'entraînement des unités d'élite (Spéciales)
 
 L'Amérique du Sud, c'est de la montagne et de la jungle.
+Pour le Brésil, les **Alpinistes** sont tes unités d'élite pour sécuriser les frontières avec le **Chili**, la **Bolivie** et le **Pérou**. Sans eux, tes Jaguars s'écraseront contre les Andes sans pouvoir avancer.
+
+En 2026, avec les nouvelles doctrines de Forces Spéciales, voici les deux compositions que je te recommande :
+
+
 
 * **Alpinistes (Mountaineers) :** Entraîne **4 divisions** d'alpinistes dès 1937. Elles seront indispensables pour passer les Andes contre le Chili ou la Bolivie.
 
