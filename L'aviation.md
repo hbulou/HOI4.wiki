@@ -33,6 +33,10 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 ### 3. Chasseurs Lourds et Bombardiers Tactiques (Châssis Moyens)
 
 * **Utilité pour le Brésil :** Les chasseurs lourds sont plus chers mais ont une **portée massive**. En Amazonie, où les aéroports sont rares et les zones immenses, ils peuvent être plus rentables que les petits chasseurs qui manquent de couverture [[[05:34](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=334)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=334)].
+
+<img width="935" height="463" alt="image" src="https://github.com/user-attachments/assets/6bc152f6-73e5-477b-8c8c-ea9290bfeacf" />
+
+
 * **Bombardiers Tactiques :** Moins efficaces que les CAS purs pour le combat, mais très flexibles. Ils peuvent faire de l'appui au sol, du bombardement stratégique ou de la frappe navale selon les besoins [[[06:41](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=401)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=401)].
 
 ### 4. Modèles de fin de partie
