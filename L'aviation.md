@@ -25,10 +25,10 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 <img width="936" height="467" alt="image" src="https://github.com/user-attachments/assets/9ab5a05b-a46b-402d-99eb-5d97dcb4b197" />
 
+* **Le modèle CAS 2 (1939) :** Amélioré avec des blocs de bombes lourds. Il offre une excellente attaque au sol (*Ground Attack*) pour aider tes chars à percer les lignes ennemies [[[02:50](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=170)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=170)].
+
 <img width="936" height="465" alt="image" src="https://github.com/user-attachments/assets/02fe4321-6cef-4be9-a810-dcf2d28291b8" />
 
-
-* **Le modèle CAS 2 (1939) :** Amélioré avec des blocs de bombes lourds. Il offre une excellente attaque au sol (*Ground Attack*) pour aider tes chars à percer les lignes ennemies [[[02:50](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=170)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=170)].
 
 ### 3. Chasseurs Lourds et Bombardiers Tactiques (Châssis Moyens)
 
