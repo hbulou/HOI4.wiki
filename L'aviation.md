@@ -11,6 +11,9 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 * **Le modèle F2 (Meta 1939) :** C'est le chasseur le plus important. Équipé de **canons lourds** et de **réservoirs auto-obturants** (*self-sealing fuel tanks*) qui utilisent du caoutchouc. Ce modèle est si efficace qu'il peut être utilisé jusqu'à la fin de la partie [[[02:03](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=123)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=123)].
 
+<img width="934" height="463" alt="image" src="https://github.com/user-attachments/assets/5ef54e78-43da-460b-acea-a7c8088ef773" />
+
+
 <img width="933" height="466" alt="image" src="https://github.com/user-attachments/assets/172f336f-81a0-453f-a10a-89eeef9ee83a" />
 
 
