@@ -16,7 +16,7 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 * **Version "Économique" du F2 :** Si vous manquez de caoutchouc (ce qui peut arriver au Brésil), remplacez les réservoirs auto-obturants par des réservoirs larguables. C'est moins protecteur mais beaucoup moins cher en ressources [[[02:22](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)].
 
-<img width="932" height="462" alt="image" src="https://github.com/user-attachments/assets/a9fb1955-ddaa-42c3-a4b3-c8fce19b99c8" />
+<img width="935" height="465" alt="image" src="https://github.com/user-attachments/assets/5e17e8d6-a2e4-4bc7-b3e1-b49a59931737" />
 
 
 ### 2. L'Appui Aérien Rapproché (CAS) - Pour tes Jaguars
