@@ -39,6 +39,9 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 * **Bombardiers Tactiques :** Moins efficaces que les CAS purs pour le combat, mais très flexibles. Ils peuvent faire de l'appui au sol, du bombardement stratégique ou de la frappe navale selon les besoins [[[06:41](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=401)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=401)].
 
+<img width="936" height="463" alt="image" src="https://github.com/user-attachments/assets/e3d49724-d224-42aa-9cda-d68cdd1ffcfc" />
+
+
 ### 4. Modèles de fin de partie
 
 * **Chasseur Supersonique :** Débloqué via les Projets Spéciaux. Il possède des statistiques de vitesse et d'agilité "insensées" qui détruisent tout ce que l'IA peut envoyer [[[05:04](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=304)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=304)].
