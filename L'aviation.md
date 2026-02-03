@@ -10,6 +10,10 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 
 * **Le modèle F2 (Meta 1939) :** C'est le chasseur le plus important. Équipé de **canons lourds** et de **réservoirs auto-obturants** (*self-sealing fuel tanks*) qui utilisent du caoutchouc. Ce modèle est si efficace qu'il peut être utilisé jusqu'à la fin de la partie [[[02:03](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=123)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=123)].
+
+<img width="933" height="466" alt="image" src="https://github.com/user-attachments/assets/172f336f-81a0-453f-a10a-89eeef9ee83a" />
+
+
 * **Version "Économique" du F2 :** Si vous manquez de caoutchouc (ce qui peut arriver au Brésil), remplacez les réservoirs auto-obturants par des réservoirs larguables. C'est moins protecteur mais beaucoup moins cher en ressources [[[02:22](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)].
 
 ### 2. L'Appui Aérien Rapproché (CAS) - Pour tes Jaguars
