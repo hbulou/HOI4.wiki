@@ -16,6 +16,9 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 * **Version "Économique" du F2 :** Si vous manquez de caoutchouc (ce qui peut arriver au Brésil), remplacez les réservoirs auto-obturants par des réservoirs larguables. C'est moins protecteur mais beaucoup moins cher en ressources [[[02:22](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)].
 
+<img width="932" height="462" alt="image" src="https://github.com/user-attachments/assets/a9fb1955-ddaa-42c3-a4b3-c8fce19b99c8" />
+
+
 ### 2. L'Appui Aérien Rapproché (CAS) - Pour tes Jaguars
 
 * **Le modèle CAS 1 (Polyvalent) :** Équipé de bombes, il peut aussi servir de bombardier naval, ce qui est utile pour un Brésil qui surveille ses côtes [[[01:09](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=69)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=69)].
