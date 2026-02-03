@@ -54,6 +54,9 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 
 * **Bombardiers Stratégiques :** Peu recommandés en solo car ils détruisent les infrastructures que vous allez bientôt occuper. Cependant, un modèle très tardif peut atteindre près de 100 d'attaque navale, capable de couler des flottes entières dans leurs ports [[[09:13](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=553)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=553)].
 
+<img width="936" height="464" alt="image" src="https://github.com/user-attachments/assets/ef83ecd9-e038-449f-b409-3b0cdb1c53f4" />
+
+
 ---
 
 ### 💡 Conseil stratégique pour ton Brésil :
