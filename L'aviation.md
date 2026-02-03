@@ -45,6 +45,10 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 ### 4. Modèles de fin de partie
 
 * **Chasseur Supersonique :** Débloqué via les Projets Spéciaux. Il possède des statistiques de vitesse et d'agilité "insensées" qui détruisent tout ce que l'IA peut envoyer [[[05:04](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=304)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=304)].
+
+<img width="933" height="468" alt="image" src="https://github.com/user-attachments/assets/5a98d168-b696-488c-a4cd-e61dae9260f3" />
+
+
 * **Bombardiers Stratégiques :** Peu recommandés en solo car ils détruisent les infrastructures que vous allez bientôt occuper. Cependant, un modèle très tardif peut atteindre près de 100 d'attaque navale, capable de couler des flottes entières dans leurs ports [[[09:13](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=553)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=553)].
 
 ---
