@@ -22,6 +22,10 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 ### 2. L'Appui Aérien Rapproché (CAS) - Pour tes Jaguars
 
 * **Le modèle CAS 1 (Polyvalent) :** Équipé de bombes, il peut aussi servir de bombardier naval, ce qui est utile pour un Brésil qui surveille ses côtes [[[01:09](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=69)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=69)].
+
+<img width="936" height="467" alt="image" src="https://github.com/user-attachments/assets/9ab5a05b-a46b-402d-99eb-5d97dcb4b197" />
+
+
 * **Le modèle CAS 2 (1939) :** Amélioré avec des blocs de bombes lourds. Il offre une excellente attaque au sol (*Ground Attack*) pour aider tes chars à percer les lignes ennemies [[[02:50](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=170)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=170)].
 
 ### 3. Chasseurs Lourds et Bombardiers Tactiques (Châssis Moyens)
