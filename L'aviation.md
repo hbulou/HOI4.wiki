@@ -5,6 +5,10 @@ Voici une synthèse des conceptions recommandées, particulièrement pertinentes
 ### 1. Les Chasseurs (Fighters) - La priorité pour la supériorité aérienne
 
 * **Le modèle F1 (Début de jeu) :** Très basique, équipé de mitrailleuses légères. Utilisez des réservoirs larguables (*drop tanks*) pour augmenter la portée, ce qui est crucial pour les vastes zones de l'Amérique du Sud [[[00:35](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=35)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=35)].
+
+<img width="935" height="469" alt="image" src="https://github.com/user-attachments/assets/01d4335c-3794-49d7-ac6c-f0761d6af41a" />
+
+
 * **Le modèle F2 (Meta 1939) :** C'est le chasseur le plus important. Équipé de **canons lourds** et de **réservoirs auto-obturants** (*self-sealing fuel tanks*) qui utilisent du caoutchouc. Ce modèle est si efficace qu'il peut être utilisé jusqu'à la fin de la partie [[[02:03](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=123)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=123)].
 * **Version "Économique" du F2 :** Si vous manquez de caoutchouc (ce qui peut arriver au Brésil), remplacez les réservoirs auto-obturants par des réservoirs larguables. C'est moins protecteur mais beaucoup moins cher en ressources [[[02:22](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)](http://www.youtube.com/watch?v=YYYcE6_7yzc&t=142)].
 
