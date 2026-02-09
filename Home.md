@@ -10,6 +10,15 @@
 
 [Les doctrines aériennes](https://github.com/hbulou/HOI4/wiki/Les-doctrines-a%C3%A9riennes)
 
+# L'aviation
+
+## Les doctrines aériennes
+* [Le brésil](https://github.com/hbulou/HOI4/wiki/Doctrines-a%C3%A9riennes-%E2%80%90-Le-Br%C3%A9sil)
+* [autres](https://github.com/hbulou/HOI4/wiki/Les-doctrines-a%C3%A9riennes)
+
+## Les modèles d'avions
+* [Le brésil](https://github.com/hbulou/HOI4/wiki/Les-mod%C3%A8les-d'avions)
+
 # Les statistique
 
 [Les statistiques](https://github.com/hbulou/HOI4/wiki/Les-statistiques)
