@@ -19,6 +19,37 @@
 ## Les modèles d'avions
 * [Le brésil](https://github.com/hbulou/HOI4/wiki/Les-mod%C3%A8les-d'avions)
 
+## Trucs & astuces
+Cette vidéo de la chaîne **segl** est un guide avancé sur l'aviation dans *Hearts of Iron IV* (HoI4). Elle couvre les mécaniques essentielles et les meilleurs modèles de conception pour 2025.
+
+Voici une synthèse structurée des points clés abordés :
+
+### 1. Mécaniques de Combat Aérien
+
+* **Règles de base :** Ne donnez pas deux missions à une escadrille. Utilisez la mission "Supériorité aérienne" par défaut, sauf si l'ennemi a des bombardiers, auquel cas passez en "Interception" [[[00:04](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=4)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=4)].
+* **Entraînement :** Entraînez toujours vos escadrilles au niveau maximum avant le combat (utilisez *Shift + Clic* sur l'icône d'exercice pour qu'ils s'arrêtent automatiquement une fois prêts) [[[00:18](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=18)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=18)].
+* **Efficacité aérienne :** Elle dépend de la couverture de la zone, du ravitaillement de l'aérodrome et de la météo. Un avion met environ 5 jours pour atteindre son efficacité maximale après un déplacement, donc évitez de bouger vos avions inutilement [[[00:54](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=54)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=54)].
+* **Détection aérienne :** Cruciale pour les bombardiers navals et la lutte anti-sous-marine. Elle est boostée par les radars et le nombre d'avions dans la zone (au-delà de 1000 chasseurs, la détection est généralement saturée) [[[01:32](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=92)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=92)].
+* **Interception de trajectoire (Path Interception) :** Vos avions peuvent être abattus en traversant des zones ennemies pour rejoindre leur mission. Vérifiez toujours le chemin parcouru par vos escadrilles [[[02:11](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=131)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=131)].
+
+### 2. Conceptions d'Avions (Designs)
+
+* **Chasseurs Légers (Fighters) :** Pour le multijoueur, le standard est d'utiliser 4 mitrailleuses lourdes (*4x Heavy MGs*) avec le moteur le plus récent. Le **moteur 3** est le minimum requis pour être compétitif [[[04:15](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=255)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=255)].
+* **Modules essentiels :** Les **réservoirs auto-obturants** (*Self-sealing fuel tanks*) sont indispensables. Ajoutez ensuite des plaques de blindage ou des réservoirs supplémentaires selon vos besoins en portée [[[04:56](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=296)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=296)].
+* **Appui Aérien Rapproché (CAS) :** Concentrez-vous sur l'attaque au sol tout en gardant un coût de production bas. Utilisez des blocs de bombes (*Bomb blocks*), puis améliorez vers les blocs lourds [[[06:36](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=396)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=396)].
+* **Bombardiers Navals :** L'auteur recommande d'utiliser des **châssis moyens** (chasseurs lourds) car les petits châssis ne peuvent pas cumuler assez de modules d'attaque navale pour être rentables [[[06:08](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=368)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=368)].
+
+### 3. Doctrines et Stratégie (Multijoueur)
+
+* **Doctrines :** Privilégiez l'arbre de gauche pour la supériorité aérienne maximale [[[07:19](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=439)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=439)].
+* **Le rôle du "Air Controller" (AC) :** En multijoueur, une seule nation doit contrôler toute l'aviation de la faction (souvent le Brésil pour les Alliés grâce à ses bonus, ou l'Allemagne/Italie pour l'Axe). Les autres nations envoient leurs avions en prêt-bail à l'AC [[[08:11](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=491)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=491)].
+* **Importance de la doctrine pour tous :** Même si vous ne contrôlez pas d'avions, prendre la **doctrine du milieu** est critique car elle augmente le bonus d'appui au sol pour vos troupes combattant sous une zone de supériorité alliée [[[07:43](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=463)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=463)].
+
+### 4. Bombardement Stratégique
+
+* Le bombardement stratégique est jugé extrêmement puissant ("overpowered") dans la version actuelle du jeu. Les Alliés doivent s'en servir pour détruire les raffineries de caoutchouc allemandes et paralyser l'économie de l'Axe [[[09:22](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=562)](http://www.youtube.com/watch?v=OG1YL-WM_ps&t=562)].
+
+Lien vers la vidéo complète : [[https://www.youtube.com/watch?v=OG1YL-WM_ps](http://www.youtube.com/watch?v=OG1YL-WM_ps)](http://www.youtube.com/watch?v=OG1YL-WM_ps)
 # Les statistique
 
 [Les statistiques](https://github.com/hbulou/HOI4/wiki/Les-statistiques)
