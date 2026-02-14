@@ -2,6 +2,12 @@
 
 [Guide pour débutants 2026](https://github.com/hbulou/HOI4/wiki/Guide-pour-d%C3%A9butant)
 
+# Production d'unités
+
+[La conversion](https://github.com/hbulou/HOI4/wiki/La-conversion)
+
+
+
 # Les doctrines
 
 [Les doctrines terrestres](https://github.com/hbulou/HOI4/wiki/Les-doctrines-terrestres)
