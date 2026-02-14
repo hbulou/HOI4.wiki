@@ -1,3 +1,8 @@
+# Brésil démocratique
+
+## Recherches
+
+
 # L'armée
 
 [L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
