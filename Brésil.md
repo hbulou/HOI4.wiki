@@ -1,8 +1,52 @@
 # Brésil démocratique
 
+Prirités
+mettre fin à l'état d'urgence
+Abroger les lois sur la sécurité nationale
+conséquence de la crise du café --> cangaçao
+radio national --> cangaço
+signer un pacte avec le cangaçào --> cangaçao
+élargir le fédéralisme -> gvt fragilisé
+mettre en place une garde national --> gvt fragilisé
+mettre fin à l'intervention miliatiare -> gvt fragilisé
+s'ouvrier au discours politique --> retire "opinion séparatistes" + Lindolfo Collor
+desenvolvimento --> atténuer économie non diversifiée
+nationaliser les banque --> vers +1 recherche empl
+
+
+## Esprie Nationaux
+* Héritage de la course aux armements -> pénalise la construction navale
+* opinions séparatistes -> -10 % de stabilité et de soutien à la guerre
+* Doctrine Monroe
+* Economie non diversifiée -> limite la productivité
+* Gouvernement fragilisé -> pénalise la stabilité
+* Etat d'urgence -> pénailse la stabilité 
+
+## Construction
+production d'une usine : 5
+
+1936 : Economie exportatrice -> vit. construct. +10%
+16 usines : 15 possédées + 1 exportation
+bien de conso : -6
+importation : -1
+
+
+## Conseillers politiques
+* Benedito Valadares (Roublard polotique) - 100 pp : poids politique +10% et cout conseiller politique -20%
+* si priorité "s'ouvrir au discour politique : Lindolfo Collor (anti-autoritaire ) : gai PP +15%, cout CP -20 %
+* Alfred Agache (Architecte moderniste) 100 pp : vit. const +5% - vit. recherche +2%
+* Joao Marques dos Resi (Ministre des transports) : Vit. COnstr. Infra +10% - Vit. Constr. Nd terres +10% - vit. constr vx ferrées +10%
+* Juscelino Varges (Capitaoine d'industrie) 150 pp : Vit. Constr. Infr +10%, Usine Civile +10% voies ferrées +10% Raffinerie +10%
+* José Américo de Almeida (Rédacteur académique) : recherche +5%, democratie +0.02
 ## Recherches
 
-
+ATTENTION : ne pas rechercher 
+*radio car on l'obtient par l'esprit national "radio nacional"
+* policie militaire car fournie avec priorité "mettre en place une garde nationale"
+### Ingénierie
+génie mécanique & électronique -> +3% de recherche
+génie mécanique -> +4% de recherche
+1936 : constructionI : vit. constr. +10%
 # L'armée
 
 [L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
