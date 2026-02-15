@@ -1,18 +1,20 @@
 # Brésil démocratique
 
-Prirités
-mettre fin à l'état d'urgence
-Abroger les lois sur la sécurité nationale
-conséquence de la crise du café --> cangaçao
-radio national --> cangaço
-signer un pacte avec le cangaçào --> cangaçao
-élargir le fédéralisme -> gvt fragilisé
-mettre en place une garde national --> gvt fragilisé
-mettre fin à l'intervention miliatiare -> gvt fragilisé
-s'ouvrier au discours politique --> retire "opinion séparatistes" + Lindolfo Collor
-desenvolvimento --> atténuer économie non diversifiée
-nationaliser les banque --> vers +1 recherche empl
+Priorités
+* mettre fin à l'état d'urgence
+* Abroger les lois sur la sécurité nationale
+* conséquence de la crise du café --> cangaçao
+* radio national --> cangaço
+* signer un pacte avec le cangaçào --> cangaçao
+* élargir le fédéralisme -> gvt fragilisé
+* mettre en place une garde national --> gvt fragilisé
+* mettre fin à l'intervention miliatiare -> gvt fragilisé
+* s'ouvrier au discours politique --> retire "opinion séparatistes" + Lindolfo Collor
+* desenvolvimento --> atténuer économie non diversifiée
+* nationaliser les banque --> vers +1 recherche empl
 
+
+Politique : oin dvl d'abord les doctrine terrestres -> théorivcin Natom Cavalcanri -10% cout doctrine
 
 ## Esprie Nationaux
 * Héritage de la course aux armements -> pénalise la construction navale
