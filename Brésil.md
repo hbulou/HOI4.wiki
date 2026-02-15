@@ -13,6 +13,7 @@ Priorités
 * desenvolvimento --> atténuer économie non diversifiée
 * nationaliser les banque --> vers +1 recherche empl
 * dissention avec le prolétariat
+* stimuler l'économie -> +2 UC
 
 
 Politique : oin dvl d'abord les doctrine terrestres -> théorivcin Natom Cavalcanri -10% cout doctrine
