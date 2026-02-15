@@ -12,6 +12,7 @@ Priorités
 * s'ouvrier au discours politique --> retire "opinion séparatistes" + Lindolfo Collor
 * desenvolvimento --> atténuer économie non diversifiée
 * nationaliser les banque --> vers +1 recherche empl
+* dissention avec le prolétariat
 
 
 Politique : oin dvl d'abord les doctrine terrestres -> théorivcin Natom Cavalcanri -10% cout doctrine
