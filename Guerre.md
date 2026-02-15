@@ -20,7 +20,10 @@ Voici une synthèse structurée des conseils et stratégies présentés :
 
  > - Le Bonus de planification (barre bleue) s'accumule lorsque vos troupes attendent avant une offensive, offrant des bonus de stats significatifs [[34:09](http://www.youtube.com/watch?v=c26yWAfVIEo&t=2049)].
 
-## 3. La Micro-gestion au combat
+## 3. Les doctrines
+[Les doctrines](https://github.com/hbulou/HOI4/wiki/Les-doctrines-terrestres)
+
+## 4. La Micro-gestion au combat
 
 Autre ressource : [Microgestion](https://github.com/hbulou/HOI4/wiki/Microgestion)
 
