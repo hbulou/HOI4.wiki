@@ -15,7 +15,8 @@ L'auteur souligne que les bonus initiaux sont désormais les plus importants, ca
 
 Le point fort de la mise à jour est que tu peux choisir tes sous-doctrines indépendamment de ta doctrine majeure [[[11:13](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=673)](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=673)].
 
-* **Infanterie :** * **Large Unit Tactics :** Réduit la largeur de combat de l'infanterie de **0.3**, ce qui est indispensable pour tout build d'infanterie [[[11:54](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=714)](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=714)].
+* **Infanterie :** 
+* **Tactiques de grandes unités :** Réduit la largeur de combat de l'infanterie de **0.3**, ce qui est indispensable pour tout build d'infanterie [[[11:54](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=714)](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=714)].
 * **Assault Infantry :** Excellente car elle donne immédiatement **+25 % d'attaque légère** à l'artillerie de soutien, la compagnie la plus utilisée du jeu [[[12:41](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=761)](http://www.youtube.com/watch?v=mPAfs2KZM-Y&t=761)].
 
 
