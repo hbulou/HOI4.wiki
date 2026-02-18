@@ -1,3 +1,6 @@
+
+[La division de montagne](https://github.com/hbulou/HOI4/wiki/La-division-de-montagne)
+
 ## Le "Jaguar" (Char Léger de Jungle)
 
 Pour concevoir un char efficace au Brésil, vous devez oublier la puissance brute et vous concentrer sur la **fiabilité** et le **poids**. En Amazonie, un char lourd est un cercueil de fer qui s'embourbe, tandis qu'un char léger bien conçu est une arme de terreur.
