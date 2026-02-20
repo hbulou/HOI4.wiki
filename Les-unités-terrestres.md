@@ -45,11 +45,12 @@ Le Brésil possède des bonus pour la jungle. Les divisions lourdes y meurent de
 
 
 
--------
+----------------------------------------------------------------------------------------------------------------------------------------
 
 ## 4. Les Alpinistes (unités d'élite)
 
 L'Amérique du Sud, c'est de la montagne et de la jungle.
+On doit souvent combattre dans des terrains difficiles (Andes, jungle amazonienne ou collines du Sud) aussi une division de montagne optimisée est essentielle.
 Pour le Brésil, les **Alpinistes** sont tes unités d'élite pour sécuriser les frontières avec le **Chili**, la **Bolivie** et le **Pérou**. Sans eux, tes Jaguars s'écraseront contre les Andes sans pouvoir avancer.
 
 En 2026, avec les nouvelles doctrines de Forces Spéciales, voici les deux compositions que je te recommande :
@@ -61,13 +62,16 @@ En 2026, avec les nouvelles doctrines de Forces Spéciales, voici les deux compo
 ### 1. La Division "Condor" (Largeur 25) - Standard Andes
 
 C'est la division polyvalente pour traverser les montagnes sans mourir d'attrition.
+Le but est de maximiser les bonus de terrain tout en gardant une largeur de combat efficace.
+25 est la largeur idéale pour les montagnes et les marais. Elle permet de remplir parfaitement le champ de bataille sans subir de pénalités majeures.
 
-* **Composition :** 8 bataillons d'Alpinistes + 3 bataillons d'Artillerie de montagne (si débloquée) ou Artillerie classique.
+* **Composition :** 8 à 9 bataillons d'Alpinistes complété de 2 à 3 bataillons d'Artillerie de montagne (si débloquée) ou Artillerie classique.
 * **Compagnies de Soutien (Crucial) :**
 * **Génie (Engineers) :** Bonus de défense et d'attaque en terrain accidenté.
-* **Artillerie de soutien :** Pour la *Soft Attack*.
+* **Génie d'assaut (Assault Engineers)** : Offre des bonus de mouvement et de combat à travers les rivières et contre les fortifications.
+* **Artillerie de soutien :** Pour la *Soft Attack*. Fournit une puissance de feu gratuite sans consommer de largeur de combat.
 * **Rangers (Compagnie de soutien de Force Spéciale) :** C'est le "must" actuel. Ils remplacent la reconnaissance classique et donnent des bonus massifs en montagne et forêt.
-* **Logistique :** Obligatoire. Le ravitaillement dans les Andes est inexistant.
+* **Logistique :** Obligatoire. Le ravitaillement dans les Andes est inexistant. Vitale pour opérer dans les zones à faible ravitaillement comme les Andes ou l'Amazonie.
 * **Hôpitaux de campagne :** Pour préserver ton *Manpower* et l'expérience de tes troupes d'élite.
 
 
