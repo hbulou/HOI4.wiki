@@ -1,59 +1,5 @@
 
 
-## 4. Les Alpinistes (unités d'élite)
-
-L'Amérique du Sud, c'est de la montagne et de la jungle.
-Pour le Brésil, les **Alpinistes** sont tes unités d'élite pour sécuriser les frontières avec le **Chili**, la **Bolivie** et le **Pérou**. Sans eux, tes Jaguars s'écraseront contre les Andes sans pouvoir avancer.
-
-En 2026, avec les nouvelles doctrines de Forces Spéciales, voici les deux compositions que je te recommande :
-
-
-* **Alpinistes (Mountaineers) :** Entraîne **4 divisions** d'alpinistes dès 1937. Elles seront indispensables pour passer les Andes contre le Chili ou la Bolivie.
-
-
-### 1. La Division "Condor" (Largeur 25) - Standard Andes
-
-C'est la division polyvalente pour traverser les montagnes sans mourir d'attrition.
-
-* **Composition :** 8 bataillons d'Alpinistes + 3 bataillons d'Artillerie de montagne (si débloquée) ou Artillerie classique.
-* **Compagnies de Soutien (Crucial) :**
-* **Génie (Engineers) :** Bonus de défense et d'attaque en terrain accidenté.
-* **Artillerie de soutien :** Pour la *Soft Attack*.
-* **Rangers (Compagnie de soutien de Force Spéciale) :** C'est le "must" actuel. Ils remplacent la reconnaissance classique et donnent des bonus massifs en montagne et forêt.
-* **Logistique :** Obligatoire. Le ravitaillement dans les Andes est inexistant.
-* **Hôpitaux de campagne :** Pour préserver ton *Manpower* et l'expérience de tes troupes d'élite.
-
-
-
----
-
-### 2. La "Brigade de Siège" (Largeur 15) - Pour les Choke Points
-
-Parfois, la largeur de combat en haute montagne est très réduite. Une petite division très musclée est plus efficace pour déloger un ennemi retranché.
-
-* **Composition :** 6 bataillons d'Alpinistes + 1 bataillon d'Artillerie.
-* **Compagnies de Soutien :** Génie, Rangers, Artillerie de soutien.
-* **Utilisation :** À envoyer par paires pour saturer les petits cols montagneux.
-
----
-
-### 💡 Doctrines des Alpinistes
-
-N'oublie pas d'utiliser ton XP de Force Spéciale (onglet en haut à droite du menu des doctrines terrestres) pour prendre l'arbre des **Alpinistes** :
-
-1. Prends la branche qui réduit la **consommation de ravitaillement**.
-2. Débloque le module qui donne des bonus de **Vitesse** en montagne. Des alpinistes qui courent à 5 ou 6 km/h en altitude peuvent encercler des divisions d'infanterie lentes très facilement.
-
----
-
-### ⚠️ Le conseil "Logistique" pour le Brésil
-
-En Amérique du Sud, le plus grand ennemi des alpinistes n'est pas le soldat chilien, c'est la **faim**.
-
-* **Avions de transport :** Même pour tes alpinistes, utilise tes avions de transport en mission *Air Supply*. Un parachutage de vivres au sommet des Andes peut transformer une défaite certaine en percée héroïque.
-* **MIO (Organisations Industrielles) :** Assigne une MIO spécialisée dans l'équipement de montagne pour réduire le poids de leur matériel.
-
-
 
 
 ## 5. Les Parachutistes (optionel)
