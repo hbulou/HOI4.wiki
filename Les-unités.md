@@ -1,17 +1,4 @@
 
-Pour le Brésil, l'entraînement des unités est une gestion de flux tendu. Il y peu d'usines au début, donc il ne faut pas équiper 50 divisions d'un coup. L'objectif est la **qualité** et la **spécialisation**.
-
-Voici comment organiser tes files d'entraînement pour réussir la stratégie Jaguar :
-
-
-
-## 2. Les blindés "Jaguar"
-
-Comme tu n'auras pas assez de chars au début pour équiper une division entière, utilise la ruse suivante :
-
-* **L'astuce :** Entraîne une division d'infanterie motorisée (ou de cavalerie) à la place.
-* **La conversion :** Une fois que tu as stocké environ **100 à 200 chars Jaguar** dans tes réserves, change le modèle de cette division entraînée en "Division Jaguar".
-* **Avantage :** Cela évite que tes chars ne soient gaspillés dans des exercices d'entraînement où ils perdent de la fiabilité et consomment du carburant pour rien.
 
 ## 3. La "Force de Jungle" (Spécificité Sud-Américaine)
 
