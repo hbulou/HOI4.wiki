@@ -5,9 +5,13 @@ Voici comment organiser tes files d'entraînement pour réussir la stratégie Ja
 
 ## 1. La priorité : Les Divisions de Garnison (Frontière)
 
-Dès le début de 1936, il faut entraîner des divisions d'infanterie simples pour tenir les frontières pendant que les chars font le travail offensif.
+Dès le début de 1936, il faut entraîner des divisions d'infanterie simples pour tenir les frontières pendant que les chars font le travail offensif. Elles doivent être bon marché.
 
 * **Modèle :** 9 Infanterie (Largeur 18).
+* **Soutien (Support) :** 
+  * **Artillerie de soutien** (Indispensable pour la puissance de feu).
+  * **Génie** (Indispensable pour le retranchement et le mouvement en jungle).
+  * **Hôpitaux de campagne** : Très utiles pour le Brésil afin de préserver votre "Manpower" limité.
 * **Volume :** Garder toujours **2 à 3 divisions** en cours d'entraînement permanent.
 * **Déploiement :** Ne pas les déployer dès qu'elles atteignent 20% (le minimum). Il faut les laisser atteindre **100% d'entraînement** pour qu'elles commencent au niveau "Entraîné" (+25% de bonus en combat).
 
