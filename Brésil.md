@@ -90,24 +90,7 @@ Pour le Brésil, la composition de vos divisions doit impérativement s'adapter 
 
 Dans la méta actuelle (2025/2026), voici les modèles recommandés :
 
-### 1. L'Infanterie de Ligne (La "Tenue de Front")
 
-C'est votre division de base pour tenir les frontières. Elle doit être bon marché.
-
-* **Composition :** 9 bataillons d'Infanterie (Largeur de combat : **18**).
-* **Soutien (Support) :** 
-  * **Artillerie de soutien** (Indispensable pour la puissance de feu).
-  * **Génie** (Indispensable pour le retranchement et le mouvement en jungle).
-  * **Hôpitaux de campagne** : Très utiles pour le Brésil afin de préserver votre "Manpower" limité.
-
-
-
-### 2. L'Infanterie Offensive (Pour "pousser")
-
-Si vous n'avez pas encore les moyens de produire des chars, utilisez une infanterie plus musclée.
-
-* **Composition :** 9 bataillons d'Infanterie + 2 bataillons d'Artillerie (Largeur : **24**).
-* **Soutien :** Génie, Artillerie, et **Anti-Air de soutien** (pour contrer la supériorité aérienne ennemie et percer les blindés légers).
 
 
 
@@ -176,7 +159,7 @@ Ne faites pas des divisions de pur blindé. Utilisez ce modèle :
 
 
 
-**Voulez-vous que je vous explique quels sont les meilleurs conseillers politiques et militaires à recruter pour booster votre production de blindés ?**
+# Meilleurs conseillers politiques et militaires à recruter pour booster votre production de blindés 
 
 Pour maximiser votre production de blindés et l'efficacité de vos divisions au Brésil, le choix de votre état-major est crucial. Vous avez besoin de réduire les coûts de conception et de booster la vitesse de vos usines.
 
