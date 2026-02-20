@@ -15,6 +15,18 @@ Dès le début de 1936, il faut entraîner des divisions d'infanterie simples po
 * **Volume :** Garder toujours **2 à 3 divisions** en cours d'entraînement permanent.
 * **Déploiement :** Ne pas les déployer dès qu'elles atteignent 20% (le minimum). Il faut les laisser atteindre **100% d'entraînement** pour qu'elles commencent au niveau "Entraîné" (+25% de bonus en combat).
 
+## 2. L'Infanterie Offensive (Pour "pousser")
+
+Si vous n'avez pas encore les moyens de produire des chars, utilisez une infanterie plus musclée.
+
+* **Composition :** 9 bataillons d'Infanterie + 2 bataillons d'Artillerie (Largeur : **24**).
+* **Soutien :** 
+	* **Génie**, 
+	* **Artillerie**
+	* **Anti-Air de soutien** (pour contrer la supériorité aérienne ennemie et percer les blindés légers).
+
+
+
 ## 2. Les blindés "Jaguar"
 
 Comme tu n'auras pas assez de chars au début pour équiper une division entière, utilise la ruse suivante :
