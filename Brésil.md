@@ -109,7 +109,7 @@ génie mécanique -> +4% de recherche
 
 ## l'armée de terre
 
-[les unités & divisions](https://github.com/hbulou/HOI4/wiki/Les-mod%C3%A8les-d'unit%C3%A9s-terrestres)
+[les unités & divisions](https://github.com/hbulou/HOI4/wiki/Les-unit%C3%A9s-terrestres)
 
 
 ## La marine
