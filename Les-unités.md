@@ -1,17 +1,5 @@
 
 
-## 3. La "Force de Jungle" (Spécificité Sud-Américaine)
-
-Le Brésil possède des bonus pour la jungle. Les divisions lourdes y meurent de faim (attrition).
-
-* **Composition :** 6 bataillons de **Chasseurs de Jungle** (ou infanterie légère).
-* **Soutien :** Compagnies de logistique (Crucial pour réduire la consommation de ravitaillement dans l'Amazonie).
-* **Note :** Gardez ces divisions petites (largeur 12 ou 15) pour qu'elles ne saturent pas le ravitaillement local.
-
-
-
--------
-
 ## 4. Les Alpinistes (unités d'élite)
 
 L'Amérique du Sud, c'est de la montagne et de la jungle.
