@@ -53,7 +53,10 @@ génie mécanique -> +4% de recherche
 1936 : constructionI : vit. constr. +10%
 # L'armée
 
-[L'entrainement d'unités](https://github.com/hbulou/HOI4/wiki/L'entrainement-d'unit%C3%A9s)
+## l'armée de terre
+
+[les unités & divisions](https://github.com/hbulou/HOI4/wiki/Les-mod%C3%A8les-d'unit%C3%A9s-terrestres)
+
 
 ## La marine
 
