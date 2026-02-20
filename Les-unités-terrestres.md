@@ -113,6 +113,7 @@ N'oublie pas d'utiliser ton XP de Force Spéciale (onglet en haut à droite du m
 2. Débloque le module qui donne des bonus de **Vitesse** en montagne. Des alpinistes qui courent à 5 ou 6 km/h en altitude peuvent encercler des divisions d'infanterie lentes très facilement.
 
 Puisque le Brésil commence souvent avec peu de main-d'œuvre, n'oubliez pas d'ajouter un **Hôpital de campagne** à vos divisions de montagne d'élite. Cela préserve l'expérience de vos troupes et réduit les pertes d'hommes lors des offensives coûteuses en terrain difficile.
+
 ---
 
 ### ⚠️ Le conseil "Logistique" pour le Brésil
@@ -123,7 +124,7 @@ En Amérique du Sud, le plus grand ennemi des alpinistes n'est pas le soldat chi
 * **MIO (Organisations Industrielles) :** Assigne une MIO spécialisée dans l'équipement de montagne pour réduire le poids de leur matériel.
 
 
-
+-----------------------------------------------------------------
 
 ## 5. Les Parachutistes (optionel)
 
