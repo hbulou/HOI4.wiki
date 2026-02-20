@@ -4,16 +4,6 @@ Pour le Brésil, l'entraînement des unités est une gestion de flux tendu. Il y
 Voici comment organiser tes files d'entraînement pour réussir la stratégie Jaguar :
 
 
-## 2. L'Infanterie Offensive (Pour "pousser")
-
-Si vous n'avez pas encore les moyens de produire des chars, utilisez une infanterie plus musclée.
-
-* **Composition :** 9 bataillons d'Infanterie + 2 bataillons d'Artillerie (Largeur : **24**).
-* **Soutien :** 
-	* **Génie**, 
-	* **Artillerie**
-	* **Anti-Air de soutien** (pour contrer la supériorité aérienne ennemie et percer les blindés légers).
-
 
 ## 2. Les blindés "Jaguar"
 
