@@ -42,6 +42,60 @@ importation : -1
 * Joao Marques dos Resi (Ministre des transports) : Vit. COnstr. Infra +10% - Vit. Constr. Nd terres +10% - vit. constr vx ferrées +10%
 * Juscelino Varges (Capitaoine d'industrie) 150 pp : Vit. Constr. Infr +10%, Usine Civile +10% voies ferrées +10% Raffinerie +10%
 * José Américo de Almeida (Rédacteur académique) : recherche +5%, democratie +0.02
+
+### Etat-major  pour maximiser votre production de blindés et l'efficacité de vos divisions au Brésil
+
+Pour maximiser votre production de blindés et l'efficacité de vos divisions au Brésil, le choix de votre état-major est crucial. Vous avez besoin de réduire les coûts de conception et de booster la vitesse de vos usines.
+
+Voici les personnages et postes à privilégier dans votre menu politique :
+
+#### 1. Le Haut Commandement Militaire (Les spécialistes)
+
+Cherchez les conseillers qui offrent des bonus spécifiques au terrain et aux blindés :
+
+* **Le Théoricien Militaire :** Choisissez celui qui donne un bonus de **Vitesse de recherche pour la Doctrine Terrestre**. (Pour le Brésil, la doctrine **"Guerre de Mouvement"** ou **"Grand Plan de Bataille"** est recommandée pour les bonus de vitesse et de retranchement).
+* **Spécialiste des Chars (Tank Expert) :** Si disponible, il booste l'attaque et la défense de vos divisions blindées.
+* **Spécialiste de l'Infanterie légère / Jungle :** Très utile au Brésil pour compenser les faiblesses de vos troupes de soutien qui accompagnent les chars.
+
+#### 2. Les Conseillers Politiques
+
+* **Le Capitaine d'Industrie :** Il augmente la vitesse de construction des **Usines Civiles**. À recruter dès 1936.
+* **L'Armurier (Armament Minister) :** Il booste la vitesse de construction des **Usines Militaires**. À recruter dès que vous commencez à produire vos chars Jaguar.
+* **Le Maître de l'Expertise (Logistics Wizard) :** Indispensable pour réduire la consommation de ravitaillement, ce qui est le problème n°1 au Brésil.
+
+---
+
+#### 3. Le Bureau de Conception (Design Companies)
+
+C'est ici que vous donnez un avantage définitif à vos chars. Vous devez dépenser 150 points de poids politique (PP) pour sélectionner un constructeur :
+
+* **Constructeur de Chars Légers :** Choisissez celui qui offre un bonus de **Fiabilité (+10%)** et de **Vitesse**.
+* *Pourquoi ?* Cela réduit le coût de vos variantes de chars et permet de conserver une fiabilité élevée même en ajoutant des canons puissants.
+
+
+
+---
+
+#### 4. Les Esprits d'Armée (Le "Meta" Management)
+
+Depuis les derniers DLC, n'oubliez pas d'utiliser votre expérience d'armée pour ces bonus passifs :
+
+| Type d'Esprit | Nom recommandé | Effet pour le Brésil |
+| --- | --- | --- |
+| **Esprit d'Armée** | *Héritage de la Manœuvre* | Réduit de -15% le coût de conception des chars. |
+| **Esprit de Division** | *Spécialisation en terrain difficile* | Réduit l'attrition en jungle/montagne. |
+| **Esprit d'Académie** | *Promotion au mérite* | Augmente les chances d'obtenir des généraux avec le trait "Organisateur" (Logistique). |
+
+---
+
+#### Résumé de votre stratégie "Politique & Officiers"
+
+1. **1936 :** Recrutez le **Capitaine d'Industrie** pour bâtir vos usines.
+2. **1937 :** Prenez le **Théoricien** pour avancer dans vos doctrines.
+3. **1938 :** Sélectionnez le **Constructeur de Chars** juste avant de lancer la recherche du Jaguar pour bénéficier du bonus.
+4. **1939 :** Nommez l'**Armurier** pour accélérer la sortie des chars des usines.
+
+-------------------------------------------------------------------------
 ## Recherches
 
 ATTENTION : ne pas rechercher 
