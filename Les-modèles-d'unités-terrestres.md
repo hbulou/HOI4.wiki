@@ -1,5 +1,4 @@
 
-[La division de montagne](https://github.com/hbulou/HOI4/wiki/La-division-de-montagne)
 
 ## Le "Jaguar" (Char Léger de Jungle)
 
