@@ -2,13 +2,6 @@
 
 
 
-## 5. Les Parachutistes (optionel)
-
-L'Amérique du Sud, c'est de la montagne et de la jungle.
-
-* **Parachutistes (Optionnel) :** Si tu as des avions de transport, entraîner 2 petites divisions de parachutistes pour capturer un port ou un hub de ravitaillement derrière les lignes ennemies est un "game changer".
-
-
 ## 6. Le char amphibie
 
 Le char amphibie est un outil **extrêmement situationnel** pour le Brésil. Dans la majorité des cas, il sera un luxe coûteux, mais dans un scénario précis, il peut devenir ton meilleur atout.
