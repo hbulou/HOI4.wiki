@@ -67,14 +67,12 @@ Le but est de maximiser les bonus de terrain tout en gardant une largeur de comb
 
 * **Composition :** 8 à 9 bataillons d'Alpinistes complété de 2 à 3 bataillons d'Artillerie de montagne (si débloquée) ou Artillerie classique.
 * **Compagnies de Soutien (Crucial) :**
-* **Génie (Engineers) :** Bonus de défense et d'attaque en terrain accidenté.
-* **Génie d'assaut (Assault Engineers)** : Offre des bonus de mouvement et de combat à travers les rivières et contre les fortifications.
-* **Artillerie de soutien :** Pour la *Soft Attack*. Fournit une puissance de feu gratuite sans consommer de largeur de combat.
-* **Rangers (Compagnie de soutien de Force Spéciale) :** C'est le "must" actuel. Ils remplacent la reconnaissance classique et donnent des bonus massifs en montagne et forêt.
-* **Logistique :** Obligatoire. Le ravitaillement dans les Andes est inexistant. Vitale pour opérer dans les zones à faible ravitaillement comme les Andes ou l'Amazonie.
-* **Hôpitaux de campagne :** Pour préserver ton *Manpower* et l'expérience de tes troupes d'élite.
-
-
+  * **Génie (Engineers) :** Bonus de défense et d'attaque en terrain accidenté.
+  * **Génie d'assaut (Assault Engineers)** : Offre des bonus de mouvement et de combat à travers les rivières et contre les fortifications.
+  * **Artillerie de soutien :** Pour la *Soft Attack*. Fournit une puissance de feu gratuite sans consommer de largeur de combat.
+  * **Rangers (Compagnie de soutien de Force Spéciale) :** C'est le "must" actuel. Ils remplacent la reconnaissance classique et donnent des bonus massifs en montagne et forêt.
+  * **Logistique :** Obligatoire. Le ravitaillement dans les Andes est inexistant. Vitale pour opérer dans les zones à faible ravitaillement comme les Andes ou l'Amazonie.
+  * **Hôpitaux de campagne :** Pour préserver ton *Manpower* et l'expérience de tes troupes d'élite.
 
 ---
 
@@ -83,10 +81,29 @@ Le but est de maximiser les bonus de terrain tout en gardant une largeur de comb
 Parfois, la largeur de combat en haute montagne est très réduite. Une petite division très musclée est plus efficace pour déloger un ennemi retranché.
 
 * **Composition :** 6 bataillons d'Alpinistes + 1 bataillon d'Artillerie.
-* **Compagnies de Soutien :** Génie, Rangers, Artillerie de soutien.
+* **Compagnies de Soutien :
+  * **Génie**
+  * **Rangers**
+  * **Artillerie de soutien**
 * **Utilisation :** À envoyer par paires pour saturer les petits cols montagneux.
 
+### 3. L'astuce "Space Marine" de montagne
+
+Si votre industrie le permet, vous pouvez ajouter **un seul bataillon d'anti-air léger automoteur (LSPAA)** avec un blindage maximal à votre division de montagne.
+
+* **Intérêt :** Cela augmente le blindage de toute la division, la rendant presque impossible à percer pour l'infanterie ennemie standard (Argentine, Colombie), tout en fournissant une protection contre l'aviation ennemie.
+
 ---
+### Synergies de Doctrines et Esprits
+
+Pour que ces divisions soient réellement "idéales", vous devez les accompagner des bons choix technologiques :
+
+* **Doctrine Terrestre** :
+  * Le **Grand Plan de Bataille** (**Grand Battleplan**) est recommandé car son bonus de planification s'applique à toutes les statistiques offensives, ce qui est crucial pour briser des lignes défensives en montagne.
+    * **Sous-Doctrines :**
+      * Utilisez la doctrine spécifique aux **Forces Spéciales** (issue du DLC *Arms Against Tyranny*) pour débloquer la réduction de largeur de combat des montagnards. Cela vous permet d'ajouter plus de bataillons dans une même division sans dépasser la limite de la tuile.
+      * **Assault Infantry :** Donne un bonus de +25% d'attaque à votre artillerie de soutien.
+      * **Esprit de l'armée :** Choisissez **Logistical Focus** (si disponible via le Grand Plan de Bataille) pour minimiser encore davantage la consommation de ravitaillement.
 
 ### 💡 Doctrines des Alpinistes
 
@@ -95,6 +112,7 @@ N'oublie pas d'utiliser ton XP de Force Spéciale (onglet en haut à droite du m
 1. Prends la branche qui réduit la **consommation de ravitaillement**.
 2. Débloque le module qui donne des bonus de **Vitesse** en montagne. Des alpinistes qui courent à 5 ou 6 km/h en altitude peuvent encercler des divisions d'infanterie lentes très facilement.
 
+Puisque le Brésil commence souvent avec peu de main-d'œuvre, n'oubliez pas d'ajouter un **Hôpital de campagne** à vos divisions de montagne d'élite. Cela préserve l'expérience de vos troupes et réduit les pertes d'hommes lors des offensives coûteuses en terrain difficile.
 ---
 
 ### ⚠️ Le conseil "Logistique" pour le Brésil
