@@ -8,8 +8,33 @@
 
 [La conversion](https://github.com/hbulou/HOI4/wiki/La-conversion)
 
+# Checks de dépard
 
+* stabilité
+* soutien de guerre
+* réserves
+* usines civ/mil/nav
+* petrole
+* convoie
+* armée terre
+* dirigeant
+* décisions
+* renseignement
+* emplacements de recherche -> état de la recherche
+* bat spec
+* ressources
 
+puis
+
+* Faire des usines civiles
+* bateau -> defaut bateau
+* usine -> fusil
+* doctrine
+* bateau
+* avions
+* analyse arbre de priorité nationale
+
+* priorité max partout sauf le premier
 # Les doctrines
 
 [Les doctrines terrestres](https://github.com/hbulou/HOI4/wiki/Les-doctrines-terrestres)
